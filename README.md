@@ -28,7 +28,7 @@ in an Infrared(IR) Camera in MP4 formate, The recorded video path should be past
 the actual video in which the pupil is detected with green circle and iris with blue ellipse, The other two windows are the visuall graphs of pupil diameter,  
 pupil - iris ratio and eye - movement detection in respective angles. The recommended distance to record the subject's eye is between 5 to 10 centimeters away
 from the subject's eye. In my case i didn't possess a Infrared(IR) Camera so i used the APURE - pupil response with time dataset which is a real time video of
-twenty individuals(10 male and 10 female) the videos are provided for both pair of eyes
+twenty individual's(10 male and 10 female) eye. The videos are provided for both pair of eyes in a controled environment.
 
   AI models used for research and testing: ChatGPT - ASTRA 6.2 and Claude Opus 5.5
 
