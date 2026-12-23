@@ -15,11 +15,11 @@ LIBRARYS REQUIRED FOR THE PROJECT:-
   5. sys
   6. pandas
 
-LABEL_PUPILS.PY:-
+LABEL_PUPILS.PY:
    In the main project the avarage of minimum and maximum diameters(in pixels) of the pupil and iris under the different lighting conditions is manually measured 
 by using (label_pupils.py) program which creates a CSV file label.csv storing the diameters(in pixels) for each eye. 
 
-PUPIL_TRACKER.PY:-
+PUPIL_TRACKER.PY:
   The pupil_tracker is the main project which Detects and tracks pupil and iris boundaries in eye images using OpenCV. Extracts measurements such as pupil diameter,
 iris diameter, pupil-iris ratio and 2D eye-movement analysis.
 
@@ -29,7 +29,7 @@ the actual video in which the pupil is detected with green circle and iris with 
 pupil - iris ratio and eye - movement detection in respective angles. The recommended distance to record the subject's eye is between 20 to 30 centimeters away
 from the subject's eye.
 
-  AI models used for research and testing ChatGPT - ASTRA 6.2 and Claude Opus 5.5
+  AI models used for research and testing: ChatGPT - ASTRA 6.2 and Claude Opus 5.5
 
   The results may be not exactly accurate and may give some inaccurate results depending on the video quality and environmetal conditions. Any currepted video or 
 any other issues in the video may give inaccurate results
