@@ -26,7 +26,7 @@ iris diameter, pupil-iris ratio and 2D eye-movement analysis.
   For analysis, a video in Infrared(IR) Camera should be recorde, which is best and easy for the detection of pupil inside iris. The video should only be recorded
 in an Infrared(IR) Camera in MP4 formate, The recorded video path should be pasted in the 9th line of code inside the double quotes. Three window of which one is 
 the actual video in which the pupil is detected with green circle and iris with blue circle, The other two windows are the visuall graphs of pupil diameter,  
-pupil - iris ratio and eye - movement detection in respective angles. The recommended distance to record the subject's eye is between 20 to 30 centimeters away
+pupil - iris ratio and eye - movement detection in respective angles. The recommended distance to record the subject's eye is between 5 to 10 centimeters away
 from the subject's eye.
 
   AI models used for research and testing: ChatGPT - ASTRA 6.2 and Claude Opus 5.5
